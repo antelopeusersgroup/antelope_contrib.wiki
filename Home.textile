@@ -1,4 +1,6 @@
-Welcome to the antelope_contrib wiki!
+Welcome to the antelope_contrib wiki! 
+
+"Home page for the Antelope Users Group":http://www.antelopeusersgroup.org
 
 h2. Switching from CVS to Git as a Read-only User:
 
