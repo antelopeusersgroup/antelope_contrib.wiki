@@ -1,5 +1,6 @@
-Welcome to the antelope_contrib wiki! 
+Welcome to the antelope_contrib wiki! This git repository stores source-code for the Antelope Users group. 
 
 "Home page for the Antelope Users Group":http://www.antelopeusersgroup.org
 
+[[Cloning the git repository of Antelope contributed-code]]
 [[Switching from CVS to Git as a Read-only User]]
