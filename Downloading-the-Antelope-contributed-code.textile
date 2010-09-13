@@ -18,12 +18,13 @@ bc. $ANTELOPE/src/contrib
 
 p. Once you have downloaded the whole contributed-code repository, assuming your Antelope environment is properly set up you could in theory compile the entire distribution with commands such as 
 
-bc. make Include
+bc. cd $ANTELOPE/src/contrib
+make Include
 make install
 
 p. This may not be advisable, however, since most of the contributed-code repository is compiled and shipped by default with Antelope, and you may not want to rewrite over working executables and files. If you are interested in one particular utility, often it is sufficient to navigate to the directory for that utility and compile it, for example 
 
-bc. cd $ANTELOPE/src/contrib/bin/rt/isi2orb
+bc. cd $ANTELOPE/src/contrib/bin/rt/liss2orb
 make Include
 make install
 
