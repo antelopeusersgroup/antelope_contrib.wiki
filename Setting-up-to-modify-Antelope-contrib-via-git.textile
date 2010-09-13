@@ -27,7 +27,7 @@ bc. % git config --global user.name "Jane Doe"
 
 5. If you're feeling adventurous, add the main Antelope Users Group repository as another remote repository (this will be quite useful later on, to compare the main repository with what you've done in your own):
 
-bc. % git remote add git://github.com/antelopeusersgroup/antelope_contrib.git gh_aug
+bc. % git remote add gh_aug git://github.com/antelopeusersgroup/antelope_contrib.git
 
 p. The string __gh_aug__ is a nickname for the main remote repository, chosen to mean "github--antelope users group". In practice, you can use any nickname you wish. 
 
