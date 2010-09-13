@@ -39,4 +39,4 @@ p. After you run **localmake_config(1)** to configure your local system, you sho
 
 ==<img src="http://www.antelopeusersgroup.org/assets/images/localmake_making_python.jpg" width=400>==
 
-p. For further details, see the man-page documentation on **localmake_config(1)** and **localmake(1)**.  
+p. For further details, see the man-page documentation on **localmake_config(1)** and **localmake(1)**.  If desired, these utilities may be run entirely via the command-line interface, and configured via text edits to local parameter files. 
