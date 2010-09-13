@@ -47,7 +47,7 @@ bc. % git checkout -b dev/dbsome_utility origin/master
 
 p. This example creates the new program *dbsome_utility* in a new git branch called __dev/dbsome_utility__. Note that upon executing the __git-commit__ command, a short message is included indicating the general nature of the change. Please make a practice of writing short, informative commit messages for the health of the repository and the sanity of your colleagues. Thanks! 
 
-p. Now if tests succeed for the new program, we can add it to our master branch. Note that before doing so it's nice to update our master branch to be concurrent with the main Antelope Users Group code base:
+p. Now if tests succeed for the new program, we can merge it into our __master__ branch. Note that before doing so it's nice to update our __master__ branch (via the __git pull__ command in the example below) to be concurrent with the main Antelope Users Group code base:
 
 bc. % git checkout master
 % git pull gh_aug/master
