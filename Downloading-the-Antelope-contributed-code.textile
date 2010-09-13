@@ -1,12 +1,12 @@
 The easiest way to get a snapshot of the Antelope-contrib source code is to go to the "Antelope-contrib git page":http://github.com/antelopeusersgroup/antelope_contrib and hit the __Download Source__ button near the upper right-hand-corner of the page. Save the resulting file, which should be named something like 
 
-bc. __antelopeusersgroup-antelope_contrib-9b8f20a.tar.gz__ 
+bc. antelopeusersgroup-antelope_contrib-9b8f20a.tar.gz
 
 p. onto your computer (the hex signature at the end of the name will most likely be different, and the filename extensions may be different depending on which download format you chose).
 
 p. After downloading, uncompress and unpack the file with standard Unix utilities. This should produce a directory named something like 
 
-bc. __antelopeusersgroup-antelope_contrib-9b8f20a__ 
+bc. antelopeusersgroup-antelope_contrib-9b8f20a
 
 p. and containing the files and directories composing the Antelope contributed-code repository. Although these can reside anywhere on your system, the standard approach is to make a directory called 
 
