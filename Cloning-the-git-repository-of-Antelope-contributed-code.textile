@@ -1,4 +1,4 @@
-To get an updatable copy of the Antelope contributed-code repository on your system, first make a place for the new Git repository copy:
+To get an updatable copy of the Antelope contributed-code repository on your system, first make a place for the new Git repository copy and cd into it, if you don't have one and/or haven't done so already:
 
 bc. % mkdir $ANTELOPE/src
 % cd $ANTELOPE/src
