@@ -2,8 +2,41 @@ For Antelope versions 4.11 and above (this may work with 4.10 but no promises), 
 
 The following instructions assume that you have downloaded the latest Antelope-contrib code onto your machine and placed the repository in the standard location 
 
-.bc $ANTELOPE/src/contrib
+bc. $ANTELOPE/src/contrib
 
-==<img src="http://www.antelopeusersgroup.org/assets/images/localmake_plain.jpg" width=400>==
+p. If you have the source-code in a non-standard location, you can still use these tools, however will have to modify parameter-files accordingly (and may have to read the __localmake(1)__ and __localmake_config(1)__ man pages). 
+
+Before we begin, there is a small housekeeping matter currently necessary, since both of these support utilities were still evolving at the time of the last Antelope release (and in fact are still evolving at the time of this writing). With your updated copy of the Antelope contributed-code repository, run the following command (the example below shows us running it twice, which is intentional):
+
+bc. % localmake bootstrap
+ % localmake bootstrap
+
+If this does not work at all, you may need to do 
+
+bc. % cd $ANTELOPE/src/contrib/bin/utility/localmake
+% make install
+% localmake bootstrap
+
+p. Now that that's taken care of, we can use the __localmake(1)__ and __localmake_config(1)__ automated build and configuration tools. To begin, try typing
+
+bc. % localmake
+
+p. This should bring up a Graphical User Interface (GUI) which  looks approximately like this:  
+
+<img src="http://www.antelopeusersgroup.org/assets/images/localmake_plain.jpg" width=400>
+
+p. Each one of the buttons initiates compilation and installation of the named set of Antelope-contrib software tools. For example, the __antelope_matlab__ button compiles and installs the Antelope Toolbox for Matlab, and the __antelope_python__ button compiles and installs the Antelope Python interface. More than likely (unless you've already run these tools before), the compilation attempt will bring up messages about needing to configure your system with the __localmake_config(1)__ utility. __localmake_config(1)__  helps you tell the Antelope-contrib compile structure where software elements are located on your system, external to Antelope, and helps you set compile-time macros appropriate for the links you want to establish (where the Matlab main directory is, which Python interpreter and Python include libraries to use, etc.). You can launch the __localmake_config(1)__ program either by typing its name on the command line
+
+bc. % localmake_config
+
+p. or by hitting the __Run localmake_config__ button in the __localmake__ GUI window. The resulting __localmake_config(1)__ GUI should look something like this: 
+
+<img src="http://www.antelopeusersgroup.org/assets/images/localmake_config_python.jpg" width=400>
+
+p. Each distinct linkage between the Antelope contributed-code and external software utilities is considered a __capability__. Generally, for each __capability__ you wish to use, you will need to do two things in __localmake_config(1)__: first, __enable__ the __capability__ with the GUI button; second, fill in any associated macros with values appropriate for your system. After you've made changes in the __localmake_config(1)__ GUI, make sure to hit the big yellow __save__ button at the top to save your configuration!
+
+p. After you run __localmake_config(1)__ to configure your local system, you should be able to compile the desired subsections of Antelope-contrib with the __localmake(1)__ utility. For example, the screenshot below shows __localmake(1)__ in the process of compiling the Antelope Python interface:
+
 ==<img src="http://www.antelopeusersgroup.org/assets/images/localmake_making_python.jpg" width=400>==
-==<img src="http://www.antelopeusersgroup.org/assets/images/localmake_config_python.jpg" width=400>==
+
+p. For further details, see the man-page documentation on __localmake_config(1)__ and __localmake(1)__.  
