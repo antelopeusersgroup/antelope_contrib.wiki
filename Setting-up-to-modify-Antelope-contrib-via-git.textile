@@ -68,7 +68,7 @@ p. Unlike other revision control systems such as CVS, with git there are actuall
 
 bc. % git checkout master
 % git pull gh_aug/master
-% git merge dev/existing_utility
+% git merge dev/fix_existing_utility
 % git push
 
 7. Once you're ready for the module to be incorporated into the main Antelope Users Group repository, navigate to your own github account page for __antelope_contrib__, e.g. 
