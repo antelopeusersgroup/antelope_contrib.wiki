@@ -8,7 +8,7 @@ If you're just using the Antelope contributed-code, not contributing to it, you 
 % mv contrib old_cvs_contrib
 %
 
-If you didn't have a previous CVS checkout of the Antelope contributed-code, make a place for the new Git repository copy:
+If you didn't have a previous CVS checkout of the Antelope contributed-code, just make a place for the new Git repository copy:
 
 % mkdir $ANTELOPE/src
 % cd $ANTELOPE/src
