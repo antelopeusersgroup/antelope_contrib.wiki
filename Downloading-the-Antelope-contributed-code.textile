@@ -8,7 +8,7 @@ p. After downloading, uncompress and unpack the file with standard Unix utilitie
 
 bc. antelopeusersgroup-antelope_contrib-9b8f20a
 
-p. and containing the files and directories composing the Antelope contributed-code repository. Although these can reside anywhere on your system, the standard approach is to make a directory called 
+p. and containing the files and directories comprising the Antelope contributed-code repository. Although these can reside anywhere on your system, the standard approach is to make a directory called 
 
 bc. $ANTELOPE/src 
 
