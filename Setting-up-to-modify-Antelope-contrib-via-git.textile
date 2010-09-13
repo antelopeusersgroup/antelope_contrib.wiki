@@ -18,6 +18,11 @@ bc. % cd $ANTELOPE
 
 p. If all goes well, this should create a copy of the antelope contributed-code  repository on your local machine. 
 
+p. At this point, it's nice to configure the repository so it knows your correct name and email address, which will show up in commit messages:
+
+bc. % git config --global user.name "Jane Doe"
+% git config --global user.email "janedoe@somewhere.com"
+
 4. If you're feeling adventurous, add the main Antelope Users Group repository as another remote repository (this will be quite useful later on, to compare the main repository with what you've done in your own):
 
 bc. % git remote add git://github.com/antelopeusersgroup/antelope_contrib.git gh_aug
