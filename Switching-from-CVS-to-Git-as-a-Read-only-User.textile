@@ -4,6 +4,4 @@ bc. % cd $ANTELOPE/src
 % mv contrib old_cvs_contrib
 %
 
-Now follow the instructions for 
-
-[[Cloning the git repository of Antelope contributed-code]]
+After you feel confident about the new setup you can always remove the old_cvs_contrib directory at your leisure. Now follow the instructions for [[Cloning the git repository of Antelope contributed-code]].
