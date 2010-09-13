@@ -10,24 +10,24 @@ bc. % cd $ANTELOPE/src
 
 p. If you didn't have a previous CVS checkout of the Antelope contributed-code, just make a place for the new Git repository copy:
 
-% mkdir $ANTELOPE/src
+bc. % mkdir $ANTELOPE/src
 % cd $ANTELOPE/src
 %
 
-Make sure you have the 'git' source-code management tools from http://www.git-scm.com installed on your system. Now clone a copy of the Antelope-contrib git repository onto your own machine: 
+p. Make sure you have the 'git' source-code management tools from http://www.git-scm.com installed on your system. Now clone a copy of the Antelope-contrib git repository onto your own machine: 
 
-% git clone git://github.com/antelopeusersgroup/antelope_contrib.git contrib
+bc. % git clone git://github.com/antelopeusersgroup/antelope_contrib.git contrib
 %
 
-That's it! If you want to compile the entire distribution, type
+p. That's it! If you want to compile the entire distribution, type
 
-% cd contrib
+bc. % cd contrib
 % make Include
 % make install
 
-If you want to update your checked-out copy of the source-code with the most recent editions to the Antelope contributed-code repository, use the 'git pull' command: 
+p. If you want to update your checked-out copy of the source-code with the most recent editions to the Antelope contributed-code repository, use the 'git pull' command: 
 
-% cd $ANTELOPE/src/contrib
+bc. % cd $ANTELOPE/src/contrib
 % git pull
 
-Be aware that the latest release may contain modifications that are under development, or intended for newer releases of software than what you have installed on your system. 
+p. Be aware that the latest release may contain modifications that are under development, or intended for newer releases of software than what you have installed on your system. 
