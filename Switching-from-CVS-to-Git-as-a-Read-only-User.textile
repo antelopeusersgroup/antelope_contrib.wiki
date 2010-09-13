@@ -1,7 +1,7 @@
-If you're just using the Antelope contributed-code, not contributing to it, you can switch from the CVS repository to the Git repository as follows. First move the old source-code base out of the way, if you have one:
+If you're just using the Antelope contributed-code, not modifying or expanding it, you can switch from the CVS repository to the Git repository as follows. First move the old source-code base out of the way, if you have one:
 
 bc. % cd $ANTELOPE/src
 % mv contrib old_cvs_contrib
 %
 
-After you feel confident about the new setup you can always remove the old_cvs_contrib directory at your leisure. Now follow the instructions for [[Cloning the git repository of Antelope contributed-code]].
+After you feel confident about the new setup you can always remove the __old_cvs_contrib__ directory at your leisure. Now follow the instructions for [[Cloning the git repository of Antelope contributed-code]].
