@@ -4,8 +4,8 @@ If you wish to submit modifications to the Antelope contributed code-base, there
 
 2. Navigate to the Antelope contributed-code git repository at "http://github.com/antelopeusersgroup/antelope_contrib":http://github.com/antelopeusersgroup/antelope_contrib. Near the upper right-hand corner of the page, hit the __Fork__ button to create your own copy of the contributed-code repository. You will now have your very own public repository for Antelope contributed-code, stored under 
 
-bc. http://github.com/__janedoe__/antelope_contrib
+bc. http://github.com/janedoe/antelope_contrib
 
 p. At this point it may be valuable to peruse the extensive help available at "The github help page":http://help.github.com. 
 
- [[Switching from CVS to Git as a Read-only User]]. 
+3. There are now conceivably several ways to proceed. For the sake of directness, this outline will explain one. First set up your ssh key with github so you can submit changes to your personal copy of the repository. 
