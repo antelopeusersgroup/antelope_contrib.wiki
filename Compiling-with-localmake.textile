@@ -29,7 +29,7 @@ p. Each one of the buttons initiates compilation and installation of the named s
 
 bc. % localmake_config
 
-p. or by hitting the __Run localmake_config__ button in the **localmake(1)** GUI window. The resulting **localmake_config(1)** GUI should look something like this: 
+p. or by hitting the __Run localmake_config__ button in the **localmake(1)** GUI window. The resulting **localmake_config(1)** GUI should look something like this (the snapshot here shows the GUI after I've already made some customizations for my local system): 
 
 <img src="http://www.antelopeusersgroup.org/assets/images/localmake_config_python.jpg" width=400>
 
