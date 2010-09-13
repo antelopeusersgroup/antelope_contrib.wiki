@@ -24,7 +24,9 @@ bc. % git remote add git://github.com/antelopeusersgroup/antelope_contrib.git gh
 
 p. The string __gh_aug__ is a nickname for the main remote repository, chosen to mean "github--antelope users group". In practice, you can use any nickname you wish. 
 
-5. You can now work in your repository, adding features and/or experimenting with code ideas as you wish. Again, numerous workflows are possible -- this document will sketch only one. One note: it is __strongly__ advisable to cordon off each set of related changes into its own git __branch__. Creating different branches is very inexpensive in git. If you do not get in the habit of using lots of branches for each of your separate endeavors, submitting your changes back to the central repository will create numerous difficulties for yourself, if not also for other parties involved. Let's add a feature to the Antelope contributed-code repository, submit it back to our personal github fork of antelope_contrib, then issue a __pull request__ to have our changes included in the main repository. The following example presumes you're already in the __$ANTELOPE/src/contrib__ directory:
+5. You can now work in your repository, adding features and/or experimenting with code ideas as you wish. Again, numerous workflows are possible -- this document will sketch only one. One note: it is __strongly__ advisable to cordon off each set of related changes into its own git branch. Creating different branches is very inexpensive in git. If you do not get in the habit of using lots of branches for each of your separate endeavors, submitting your changes back to the central repository will create numerous difficulties for yourself, if not also for other parties involved. 
+
+p. Let's add a feature to the Antelope contributed-code repository, submit it back to our personal github fork of antelope_contrib, then issue a __pull request__ to have our changes included in the main repository. The following example presumes you're already in the __$ANTELOPE/src/contrib__ directory:
 
 bc. % git checkout -b dev/dbsome_utility origin/master
 % cd bin/db
@@ -36,7 +38,7 @@ bc. % git checkout -b dev/dbsome_utility origin/master
 % git add dbsome_utility.c dbsome_utility.1 Makefile
 % git commit -m 'New database utility to do X'
 
-p. This example creates the new program *dbsome_utility* in a new git branch. Note that upon executing the git-commit command, a short message is included indicating the general nature of the change. Please make a practice of writing short, informative commit messages for the health of the repository and the sanity of your colleagues. Thanks! 
+p. This example creates the new program *dbsome_utility* in a new git branch. Note that upon executing the __git-commit__ command, a short message is included indicating the general nature of the change. Please make a practice of writing short, informative commit messages for the health of the repository and the sanity of your colleagues. Thanks! 
 
 p. Now if tests succeed for the new program, we can add it to our master branch. Note that before doing so it's nice to update our master branch to be concurrent with the main Antelope Users Group code base:
 
@@ -45,12 +47,12 @@ bc. % git checkout master
 % git merge dev/dbsome_utility
 % git push
 
-p. If all goes well, the new program *dbsome_utility* will be part of your personal github copy of antelope_contrib, immediately available for public use. If you'd like, you can notify colleagues of this right away and they can begin experimenting with it. (If you want to be really fancy, you can push the new utility to a non-master branch of your own repository, continuing to develop it there in collaboration with colleagues until all the bugs are worked out).  
+p. If all goes well, the new program *dbsome_utility* will be part of your personal github copy of __antelope_contrib__, immediately available for public use. If you'd like, you can notify colleagues of this right away and they can begin experimenting with it, directly out of your own fork of __antelope_contrib__. (If you want to be really fancy, you can push the new utility to a non-master branch of your own repository, continuing to develop it there in collaboration with colleagues until all the bugs are worked out).  
 
-6. Once you're ready for the module to be incorporated into the main Antelope Users Group repository, navigate to your own github account page for antelope_contrib, e.g. 
+6. Once you're ready for the module to be incorporated into the main Antelope Users Group repository, navigate to your own github account page for __antelope_contrib__, e.g. 
 
 bc. http://github.com/janedoe/antelope_contrib.git
 
 p. and hit the __Pull Request__ button near the upper right. This requests that one of the collaborators on the Antelope Users Group page pull in the changes from your fork of the repository into the main repository. (Note here the distributed, non-central nature of git: there's nothing to prevent the __janedoe__ repository from becoming more authoritative than the __antelopeusersgroup__ repository, other than community convention. Also note that as the transition of Antelope-contrib to git evolves, we will endeavor to eliminate the middle-people in the collaboration model.) 
 
-p. (As a final note, make sure not to make any manual changes to the epicenter/epicenter_cvs branches. These are the mirrors of the CVS Antelope-contrib repository, which are automatically merged into the github master branch. Any manual changes will probably hamstring the automation. Also, in the name of protecting the automation for as long as possible, once you start modifying an antelope-contrib program via git, it is best not to submit any more changes for that program via CVS, or a large mess may result).  
+p. (As a final note, make sure not to make any manual changes to the __epicenter/epicenter_cvs__ branches. These are the mirrors of the CVS Antelope-contrib repository, which are automatically merged into the github master branch. Any manual changes will probably hamstring the automation. Also, in the name of protecting the automation for as long as possible, once you start modifying an antelope-contrib program via git, it is best not to submit any more changes for that program via CVS, or a large mess may result, necessitating the immediate abandonment of the CVS repository, rather than gradual phase-out).  
