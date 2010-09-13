@@ -1,1 +1,12 @@
 Welcome to the antelope_contrib wiki!
+
+.h1 Switching from CVS to Git as a Read-only User
+.p If you're just using the Antelope contributed-code, not contributing to it, you can switch from the CVS repository to the Git repository as follows. First move the old source-code base out of the way, if you have one:
+
+.bc % cd $ANTELOPE/src
+% mv contrib old_cvs_contrib
+
+.p If you didn't have a previous CVS checkout of the Antelope contributed-code, make a place for the new Git repository copy:
+
+.bc % mkdir $ANTELOPE/src
+% cd $ANTELOPE/src
