@@ -38,7 +38,7 @@ bc. % git checkout -b dev/dbsome_utility origin/master
 % git add dbsome_utility.c dbsome_utility.1 Makefile
 % git commit -m 'New database utility to do X'
 
-p. This example creates the new program *dbsome_utility* in a new git branch. Note that upon executing the __git-commit__ command, a short message is included indicating the general nature of the change. Please make a practice of writing short, informative commit messages for the health of the repository and the sanity of your colleagues. Thanks! 
+p. This example creates the new program *dbsome_utility* in a new git branch called __dev/dbsome_utility__. Note that upon executing the __git-commit__ command, a short message is included indicating the general nature of the change. Please make a practice of writing short, informative commit messages for the health of the repository and the sanity of your colleagues. Thanks! 
 
 p. Now if tests succeed for the new program, we can add it to our master branch. Note that before doing so it's nice to update our master branch to be concurrent with the main Antelope Users Group code base:
 
