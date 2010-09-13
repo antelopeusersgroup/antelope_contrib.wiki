@@ -33,7 +33,7 @@ p. The string __gh_aug__ is a nickname for the main remote repository, chosen to
 
 6. You can now work in your repository, adding features and/or experimenting with code ideas as you wish. Again, numerous workflows are possible -- this document will sketch only one. One note: it is __strongly__ advisable to cordon off each set of related changes into its own git branch. Creating different branches is very inexpensive in git. If you do not get in the habit of using lots of branches for each of your separate endeavors, submitting your changes back to the central repository will create numerous difficulties for yourself, if not also for other parties involved. 
 
-p. Let's add a feature to the Antelope contributed-code repository, submit it back to our personal github fork of __antelope_contrib__, then issue a __Pull Request__ to have our changes included in the main repository. The following example presumes you're already in the __$ANTELOPE/src/contrib__ directory:
+p. Let's add a program to the Antelope contributed-code repository, submit it back to our personal github fork of __antelope_contrib__, then issue a __Pull Request__ to have our changes included in the main repository. The following example presumes you're already in the __$ANTELOPE/src/contrib__ directory:
 
 bc. % git checkout -b dev/dbsome_utility origin/master
 % cd bin/db
@@ -55,6 +55,21 @@ bc. % git checkout master
 % git push
 
 p. If all goes well, the new program *dbsome_utility* will be part of your personal github copy of __antelope_contrib__, immediately available for public use. If you'd like, you can notify colleagues of this right away and they can begin experimenting with it, directly out of your own fork of __antelope_contrib__. (If you want to be really fancy, you can push the new utility to a non-master branch of your own repository, continuing to develop it there in collaboration with colleagues until all the bugs are worked out).  
+
+p. As an alternative example, if you just want to modify an existing file in the repository, do something like the following:
+
+bc. % git checkout -b dev/fix_existing_utility origin/master
+% cd bin/db/existing_utility
+% vi existing_utility.c
+% git add existing_utility.c
+% git commit -m 'Add feature X to existing_utility'
+
+p. Unlike other revision control systems such as CVS, with git there are actually two steps to get your changes committed, first __git add__ and then __git commit__. The __git add__ command is necessary to put your changes into the temporary __index__ git uses to stage changes about to be made. The following __git commit__ command then inserts those changes into your branch when you are ready. Once your changes are committed, you can merge them into your master branch:
+
+bc. % git checkout master
+% git pull gh_aug/master
+% git merge dev/existing_utility
+% git push
 
 7. Once you're ready for the module to be incorporated into the main Antelope Users Group repository, navigate to your own github account page for __antelope_contrib__, e.g. 
 
