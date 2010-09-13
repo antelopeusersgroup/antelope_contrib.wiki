@@ -2,7 +2,7 @@ Welcome to the antelope_contrib wiki!
 
 "Home page for the Antelope Users Group":http://www.antelopeusersgroup.org
 
-[[Switching from CVS to Git as a Read-only User]]
+h2. Switching from CVS to Git as a Read-only User
 
 If you're just using the Antelope contributed-code, not contributing to it, you can switch from the CVS repository to the Git repository as follows. First move the old source-code base out of the way, if you have one:
 
