@@ -1,14 +1,16 @@
 If you wish to submit modifications to the Antelope contributed code-base, there are numerous ways to accomplish the task. Also, as a community our model for git repository management is still evolving. Further understanding is available from the numerous books and tutorials available about git. This page presents one currently recommended path, which may evolve with time. 
 
-1. Make a "github":http://github.com account for yourself if you don't already have one. In the following example, we'll assume you're making an account under the name __janedoe__. Sign in to this github account on "github":http://github.com. 
+1. Make sure you have the __Git__ source-code management tools properly installed and ready to use on your system. If not, refer to the "Git Home Page":http://www.git-scm.com to download and install them. (Try typing "git" on the command-line of your terminal -- if it emits a usage line, you're probably ready to move to the next step; if not, you may have to find the tools on your system or install them). 
 
-2. Navigate to the Antelope contributed-code git repository at "http://github.com/antelopeusersgroup/antelope_contrib":http://github.com/antelopeusersgroup/antelope_contrib. Near the upper right-hand corner of the page, hit the __Fork__ button to create your own copy of the contributed-code repository. You will now have your very own public repository for Antelope contributed-code, stored under 
+2. Make a "github":http://github.com account for yourself if you don't already have one. In the following example, we'll assume you're making an account under the name __janedoe__. Sign in to this github account on "github":http://github.com. 
+
+3. Navigate to the Antelope contributed-code git repository at "http://github.com/antelopeusersgroup/antelope_contrib":http://github.com/antelopeusersgroup/antelope_contrib. Near the upper right-hand corner of the page, hit the __Fork__ button to create your own copy of the contributed-code repository. You will now have your very own public repository for Antelope contributed-code, stored under 
 
 bc. http://github.com/janedoe/antelope_contrib
 
 p. At this point it may be valuable to peruse the extensive help available at "The github help page":http://help.github.com. 
 
-3. There are now conceivably several ways to proceed. For the sake of directness, this outline will explain one. First "set up your ssh key with github":http://help.github.com/mac-key-setup so you can download your repository via your personal URL, which allows you to submit changes to your personal copy of the repository (unlike the public URL for your repository, which provides read-only access for the public). After adding your ssh key to your github account:
+4. There are now conceivably several ways to proceed. For the sake of directness, this outline will explain one. First "set up your ssh key with github":http://help.github.com/mac-key-setup so you can download your repository via your personal URL, which allows you to submit changes to your personal copy of the repository (unlike the public URL for your repository, which provides read-only access for the public). After adding your ssh key to your github account:
 
 bc. % cd $ANTELOPE
 % mkdir src
@@ -23,13 +25,13 @@ p. At this point, it's nice to configure the repository so it knows your correct
 bc. % git config --global user.name "Jane Doe"
 % git config --global user.email "janedoe@somewhere.com"
 
-4. If you're feeling adventurous, add the main Antelope Users Group repository as another remote repository (this will be quite useful later on, to compare the main repository with what you've done in your own):
+5. If you're feeling adventurous, add the main Antelope Users Group repository as another remote repository (this will be quite useful later on, to compare the main repository with what you've done in your own):
 
 bc. % git remote add git://github.com/antelopeusersgroup/antelope_contrib.git gh_aug
 
 p. The string __gh_aug__ is a nickname for the main remote repository, chosen to mean "github--antelope users group". In practice, you can use any nickname you wish. 
 
-5. You can now work in your repository, adding features and/or experimenting with code ideas as you wish. Again, numerous workflows are possible -- this document will sketch only one. One note: it is __strongly__ advisable to cordon off each set of related changes into its own git branch. Creating different branches is very inexpensive in git. If you do not get in the habit of using lots of branches for each of your separate endeavors, submitting your changes back to the central repository will create numerous difficulties for yourself, if not also for other parties involved. 
+6. You can now work in your repository, adding features and/or experimenting with code ideas as you wish. Again, numerous workflows are possible -- this document will sketch only one. One note: it is __strongly__ advisable to cordon off each set of related changes into its own git branch. Creating different branches is very inexpensive in git. If you do not get in the habit of using lots of branches for each of your separate endeavors, submitting your changes back to the central repository will create numerous difficulties for yourself, if not also for other parties involved. 
 
 p. Let's add a feature to the Antelope contributed-code repository, submit it back to our personal github fork of __antelope_contrib__, then issue a __Pull Request__ to have our changes included in the main repository. The following example presumes you're already in the __$ANTELOPE/src/contrib__ directory:
 
@@ -54,7 +56,7 @@ bc. % git checkout master
 
 p. If all goes well, the new program *dbsome_utility* will be part of your personal github copy of __antelope_contrib__, immediately available for public use. If you'd like, you can notify colleagues of this right away and they can begin experimenting with it, directly out of your own fork of __antelope_contrib__. (If you want to be really fancy, you can push the new utility to a non-master branch of your own repository, continuing to develop it there in collaboration with colleagues until all the bugs are worked out).  
 
-6. Once you're ready for the module to be incorporated into the main Antelope Users Group repository, navigate to your own github account page for __antelope_contrib__, e.g. 
+7. Once you're ready for the module to be incorporated into the main Antelope Users Group repository, navigate to your own github account page for __antelope_contrib__, e.g. 
 
 bc. http://github.com/janedoe/antelope_contrib.git
 
