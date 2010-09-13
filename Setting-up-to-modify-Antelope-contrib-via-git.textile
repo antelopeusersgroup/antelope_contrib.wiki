@@ -8,4 +8,18 @@ bc. http://github.com/janedoe/antelope_contrib
 
 p. At this point it may be valuable to peruse the extensive help available at "The github help page":http://help.github.com. 
 
-3. There are now conceivably several ways to proceed. For the sake of directness, this outline will explain one. First set up your ssh key with github so you can submit changes to your personal copy of the repository. 
+3. There are now conceivably several ways to proceed. For the sake of directness, this outline will explain one. First "set up your ssh key with github":http://help.github.com/mac-key-setup so you can download your repository via your personal URL, which allows you to submit changes to your personal copy of the repository (unlike the public URL for your repository, which provides read-only access for the public). After adding your ssh key to your github account:
+
+bc. % cd $ANTELOPE
+% mkdir src
+% cd src
+% git clone git@github.com:janedoe/antelope_contrib.git contrib
+% cd contrib
+
+p. If all goes well, this should create a copy of the antelope contributed-code  repository on your local machine. 
+
+4. If you're feeling adventurous, add the main Antelope Users Group repository as another __remote__ repository (this will be quite useful later on, to compare the main repository with what you've done in your own):
+
+bc. % git remote add git://github.com/antelopeusersgroup/antelope_contrib.git gh_aug
+
+p. The string __gh_aug__ is a nickname for the main remote repository, chosen to mean "github--antelope users group". In practice, you can use any nickname you wish. 
