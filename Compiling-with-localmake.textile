@@ -1,1 +1,1 @@
-==<img src="http://www.antelopeusersgroup.org/assets/images/localmake_plain.jpg">==
+==<img src="http://www.antelopeusersgroup.org/assets/images/localmake_plain.jpg" width=400>==
