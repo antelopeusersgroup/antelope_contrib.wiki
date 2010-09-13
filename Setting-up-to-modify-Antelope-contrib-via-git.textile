@@ -20,7 +20,7 @@ bc. % cd $ANTELOPE
 
 p. If all goes well, this should create a copy of the antelope contributed-code  repository on your local machine. 
 
-p. At this point, it's nice to configure the repository so it knows your correct name and email address, which will show up in commit messages:
+p. At this point, it's nice to configure the repository so it knows your correct name and email address, which will show up in commit messages. Make sure you're in the __$ANTELOPE/src/contrib__ directory or a subdirectory when you execute this and all other __git__ commands relevant to this repository (otherwise __git__ won't be able to find it's notes on this repository):
 
 bc. % git config --global user.name "Jane Doe"
 % git config --global user.email "janedoe@somewhere.com"
