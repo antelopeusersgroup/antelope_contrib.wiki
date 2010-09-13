@@ -9,7 +9,7 @@ p. If you have the source-code in a non-standard location, you can still use the
 Before we begin, there is a small housekeeping matter currently necessary, since both of these support utilities were still evolving at the time of the last Antelope release (and in fact are still evolving at the time of this writing). With your updated copy of the Antelope contributed-code repository, run the following command (the example below shows us running it twice, which is intentional):
 
 bc. % localmake bootstrap
- % localmake bootstrap
+% localmake bootstrap
 
 If this does not work at all, you may need to do 
 
